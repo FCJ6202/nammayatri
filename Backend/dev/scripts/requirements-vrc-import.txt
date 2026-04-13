@@ -1,0 +1,3 @@
+# Used only by import_vehicle_registration_certificate_from_csv.py
+# Install inside a venv: python3 -m venv .vrc-import-venv && source .../bin/activate && pip install -r requirements-vrc-import.txt
+psycopg2-binary>=2.9
